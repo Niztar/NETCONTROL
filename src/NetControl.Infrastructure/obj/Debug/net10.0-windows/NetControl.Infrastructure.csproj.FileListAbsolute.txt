@@ -13,3 +13,4 @@ C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Infrastructure\obj\De
 C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Infrastructure\obj\Debug\net10.0-windows\refint\NetControl.Infrastructure.dll
 C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Infrastructure\obj\Debug\net10.0-windows\NetControl.Infrastructure.pdb
 C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Infrastructure\obj\Debug\net10.0-windows\ref\NetControl.Infrastructure.dll
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Infrastructure\obj\Debug\net10.0-windows\NetControl.Infrastructure.sourcelink.json

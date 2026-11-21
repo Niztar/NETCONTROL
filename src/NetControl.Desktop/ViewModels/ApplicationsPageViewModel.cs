@@ -1,6 +1,5 @@
 using System.Collections.ObjectModel;
 using System.ComponentModel;
-using System.ComponentModel;
 using System.IO;
 using System.Runtime.CompilerServices;
 using System.Security;
@@ -199,7 +198,18 @@ public sealed class ApplicationsPageViewModel : PageViewModel, INotifyPropertyCh
     private void AddExecutable()
     {
         ErrorMessage = null;
-        var selectedPath = _filePicker.PickExecutable();
+        string? selectedPath;
+        try
+        {
+            selectedPath = _filePicker.PickExecutable();
+        }
+        catch (Exception exception) when (exception is Win32Exception or InvalidOperationException)
+        {
+            StatusMessage = string.Empty;
+            ErrorMessage = $"No se pudo abrir el selector de archivos: {exception.Message}";
+            return;
+        }
+
         if (selectedPath is null)
         {
             StatusMessage = "Selección cancelada; la lista no cambió.";
@@ -305,7 +315,11 @@ public sealed class ApplicationsPageViewModel : PageViewModel, INotifyPropertyCh
             normalizedPath = Path.GetFullPath(executablePath);
         }
         catch (Exception exception) when (
-            exception is ArgumentException or IOException or NotSupportedException)
+            exception is ArgumentException
+                or IOException
+                or NotSupportedException
+                or SecurityException
+                or UnauthorizedAccessException)
         {
             errorMessage = $"La ruta del ejecutable no es válida: {exception.Message}";
             return false;

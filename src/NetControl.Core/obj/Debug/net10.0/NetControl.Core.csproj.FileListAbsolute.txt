@@ -9,3 +9,4 @@ C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Core\obj\Debug\net10.
 C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Core\obj\Debug\net10.0\refint\NetControl.Core.dll
 C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Core\obj\Debug\net10.0\NetControl.Core.pdb
 C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Core\obj\Debug\net10.0\ref\NetControl.Core.dll
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Core\obj\Debug\net10.0\NetControl.Core.sourcelink.json
