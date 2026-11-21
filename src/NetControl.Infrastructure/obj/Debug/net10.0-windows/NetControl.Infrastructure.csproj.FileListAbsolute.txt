@@ -1,0 +1,15 @@
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Infrastructure\bin\Debug\net10.0-windows\NetControl.Infrastructure.deps.json
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Infrastructure\bin\Debug\net10.0-windows\NetControl.Infrastructure.dll
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Infrastructure\bin\Debug\net10.0-windows\NetControl.Infrastructure.pdb
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Infrastructure\bin\Debug\net10.0-windows\NetControl.Core.dll
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Infrastructure\bin\Debug\net10.0-windows\NetControl.Core.pdb
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Infrastructure\obj\Debug\net10.0-windows\NetControl.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Infrastructure\obj\Debug\net10.0-windows\NetControl.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Infrastructure\obj\Debug\net10.0-windows\NetControl.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Infrastructure\obj\Debug\net10.0-windows\NetControl.Infrastructure.AssemblyInfo.cs
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Infrastructure\obj\Debug\net10.0-windows\NetControl.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Infrastructure\obj\Debug\net10.0-windows\NetContr.08C249BA.Up2Date
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Infrastructure\obj\Debug\net10.0-windows\NetControl.Infrastructure.dll
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Infrastructure\obj\Debug\net10.0-windows\refint\NetControl.Infrastructure.dll
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Infrastructure\obj\Debug\net10.0-windows\NetControl.Infrastructure.pdb
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Infrastructure\obj\Debug\net10.0-windows\ref\NetControl.Infrastructure.dll

@@ -1,0 +1,212 @@
+<UserControl x:Class="NetControl.Desktop.Views.ApplicationsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid Margin="36,28,36,24">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <StackPanel>
+            <TextBlock Text="{Binding Title}"
+                       FontSize="26"
+                       FontWeight="SemiBold"
+                       Foreground="{StaticResource PrimaryTextBrush}" />
+            <TextBlock Text="{Binding Subtitle}"
+                       Margin="0,6,0,0"
+                       FontSize="13"
+                       Foreground="{StaticResource MutedTextBrush}" />
+        </StackPanel>
+
+        <Border Grid.Row="1"
+                Margin="0,22,0,16"
+                Padding="14"
+                CornerRadius="12"
+                Background="{StaticResource CardBrush}"
+                BorderBrush="{StaticResource DividerBrush}"
+                BorderThickness="1">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="165" />
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+
+                    <TextBox Grid.Column="0"
+                             Height="38"
+                             Margin="0,0,10,0"
+                             ToolTip="Buscar por nombre o ruta completa"
+                             Text="{Binding SearchText, UpdateSourceTrigger=PropertyChanged}" />
+
+                    <ComboBox Grid.Column="1"
+                              Height="38"
+                              Margin="0,0,10,0"
+                              VerticalContentAlignment="Center"
+                              DisplayMemberPath="Label"
+                              ItemsSource="{Binding SourceFilters}"
+                              SelectedItem="{Binding SelectedSourceFilter}" />
+
+                    <Button Grid.Column="2"
+                            Margin="0,0,8,0"
+                            AutomationProperties.Name="Detectar aplicaciones instaladas"
+                            Style="{StaticResource SecondaryActionButtonStyle}"
+                            Command="{Binding DetectInstalledCommand}"
+                            ToolTip="Buscar ejecutables publicados en el registro de desinstalación de Windows">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="↻" Margin="0,0,7,0" />
+                            <TextBlock Text="Detectar instaladas" />
+                        </StackPanel>
+                    </Button>
+
+                    <Button Grid.Column="3"
+                            AutomationProperties.Name="Agregar ejecutable"
+                            Style="{StaticResource PrimaryActionButtonStyle}"
+                            Command="{Binding AddExecutableCommand}">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="+" Margin="0,0,7,0" FontSize="16" />
+                            <TextBlock Text="Agregar .exe" />
+                        </StackPanel>
+                    </Button>
+                </Grid>
+
+                <StackPanel Grid.Row="1" Margin="2,12,2,0">
+                    <TextBlock Text="{Binding StatusMessage}"
+                               FontSize="11"
+                               TextWrapping="Wrap"
+                               Foreground="{StaticResource MutedTextBrush}" />
+                    <TextBlock Text="{Binding ErrorMessage}"
+                               Visibility="{Binding HasError, Converter={StaticResource BooleanToVisibilityConverter}}"
+                               FontSize="11"
+                               TextWrapping="Wrap"
+                               Foreground="{StaticResource ErrorTextBrush}" />
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <ListView Grid.Row="2"
+                  ItemsSource="{Binding FilteredApplications}"
+                  Background="Transparent"
+                  BorderThickness="0"
+                  Padding="0"
+                  ScrollViewer.CanContentScroll="True"
+                  VirtualizingPanel.IsVirtualizing="True"
+                  VirtualizingPanel.VirtualizationMode="Recycling">
+            <ListView.ItemContainerStyle>
+                <Style TargetType="{x:Type ListViewItem}">
+                    <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+                    <Setter Property="Padding" Value="0" />
+                    <Setter Property="Margin" Value="0,0,0,8" />
+                    <Setter Property="BorderThickness" Value="0" />
+                    <Setter Property="Background" Value="Transparent" />
+                    <Setter Property="FocusVisualStyle" Value="{x:Null}" />
+                </Style>
+            </ListView.ItemContainerStyle>
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <Border Padding="14"
+                            CornerRadius="11"
+                            Background="{StaticResource CardBrush}"
+                            BorderBrush="{StaticResource DividerBrush}"
+                            BorderThickness="1">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="52" />
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="140" />
+                                <ColumnDefinition Width="150" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+
+                            <Border Width="42"
+                                    Height="42"
+                                    VerticalAlignment="Center"
+                                    CornerRadius="10"
+                                    Background="{StaticResource AccentMutedBrush}">
+                                <Grid>
+                                    <TextBlock Text="▣"
+                                               HorizontalAlignment="Center"
+                                               VerticalAlignment="Center"
+                                               FontSize="18"
+                                               Foreground="{StaticResource AccentBrush}" />
+                                    <Image Source="{Binding Icon}"
+                                           Width="32"
+                                           Height="32"
+                                           ToolTip="{Binding IconToolTip}"
+                                           RenderOptions.BitmapScalingMode="HighQuality">
+                                        <Image.Style>
+                                            <Style TargetType="{x:Type Image}">
+                                                <Setter Property="Visibility" Value="Visible" />
+                                                <Style.Triggers>
+                                                    <DataTrigger Binding="{Binding Icon}" Value="{x:Null}">
+                                                        <Setter Property="Visibility" Value="Collapsed" />
+                                                    </DataTrigger>
+                                                </Style.Triggers>
+                                            </Style>
+                                        </Image.Style>
+                                    </Image>
+                                </Grid>
+                            </Border>
+
+                            <StackPanel Grid.Column="1"
+                                        VerticalAlignment="Center"
+                                        Margin="12,0,12,0">
+                                <TextBlock Text="{Binding Name}"
+                                           FontSize="13"
+                                           FontWeight="SemiBold"
+                                           TextTrimming="CharacterEllipsis"
+                                           Foreground="{StaticResource PrimaryTextBrush}" />
+                                <TextBlock Text="{Binding ExecutablePath}"
+                                           Margin="0,5,0,0"
+                                           FontSize="10"
+                                           TextTrimming="CharacterEllipsis"
+                                           ToolTip="{Binding ExecutablePath}"
+                                           Foreground="{StaticResource MutedTextBrush}" />
+                            </StackPanel>
+
+                            <Border Grid.Column="2"
+                                    Padding="9,5"
+                                    VerticalAlignment="Center"
+                                    HorizontalAlignment="Left"
+                                    CornerRadius="7"
+                                    Background="#1A2635">
+                                <TextBlock Text="{Binding SourceLabel}"
+                                           FontSize="10"
+                                           Foreground="{StaticResource SecondaryTextBrush}" />
+                            </Border>
+
+                            <StackPanel Grid.Column="3"
+                                        VerticalAlignment="Center"
+                                        Margin="8,0">
+                                <TextBlock Text="Firewall"
+                                           FontSize="9"
+                                           Foreground="{StaticResource MutedTextBrush}" />
+                                <TextBlock Text="{Binding FirewallStatus}"
+                                           Margin="0,3,0,0"
+                                           FontSize="10"
+                                           Foreground="{StaticResource SecondaryTextBrush}" />
+                            </StackPanel>
+
+                            <Button Grid.Column="4"
+                                    VerticalAlignment="Center"
+                                    AutomationProperties.Name="Quitar de la lista"
+                                    Style="{StaticResource RemoveActionButtonStyle}"
+                                    Command="{Binding DataContext.RemoveApplicationCommand, RelativeSource={RelativeSource AncestorType={x:Type ListView}}}"
+                                    CommandParameter="{Binding}"
+                                    ToolTip="Quitar de la lista de esta sesión">
+                                <TextBlock Text="Quitar" FontSize="10" />
+                            </Button>
+                        </Grid>
+                    </Border>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+    </Grid>
+</UserControl>

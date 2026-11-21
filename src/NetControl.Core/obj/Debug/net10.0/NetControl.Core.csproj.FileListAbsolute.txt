@@ -1,0 +1,11 @@
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Core\bin\Debug\net10.0\NetControl.Core.deps.json
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Core\bin\Debug\net10.0\NetControl.Core.dll
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Core\bin\Debug\net10.0\NetControl.Core.pdb
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Core\obj\Debug\net10.0\NetControl.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Core\obj\Debug\net10.0\NetControl.Core.AssemblyInfoInputs.cache
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Core\obj\Debug\net10.0\NetControl.Core.AssemblyInfo.cs
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Core\obj\Debug\net10.0\NetControl.Core.csproj.CoreCompileInputs.cache
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Core\obj\Debug\net10.0\NetControl.Core.dll
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Core\obj\Debug\net10.0\refint\NetControl.Core.dll
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Core\obj\Debug\net10.0\NetControl.Core.pdb
+C:\Users\Niztar\OneDrive\Vídeos\NETCONTROL\src\NetControl.Core\obj\Debug\net10.0\ref\NetControl.Core.dll

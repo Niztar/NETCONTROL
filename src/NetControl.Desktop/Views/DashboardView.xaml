@@ -1,0 +1,180 @@
+<UserControl x:Class="NetControl.Desktop.Views.DashboardView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <ScrollViewer VerticalScrollBarVisibility="Auto"
+                  HorizontalScrollBarVisibility="Disabled">
+        <StackPanel Margin="36,32,36,32">
+            <TextBlock Text="{Binding Title}"
+                       FontSize="26"
+                       FontWeight="SemiBold"
+                       Foreground="{StaticResource PrimaryTextBrush}" />
+            <TextBlock Text="{Binding Subtitle}"
+                       Margin="0,6,0,0"
+                       FontSize="13"
+                       Foreground="{StaticResource MutedTextBrush}" />
+
+            <Border Margin="0,26,0,0"
+                    Padding="30"
+                    CornerRadius="16"
+                    Background="{StaticResource CardBrush}"
+                    BorderBrush="{StaticResource DividerBrush}"
+                    BorderThickness="1">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="245" />
+                    </Grid.ColumnDefinitions>
+
+                    <StackPanel VerticalAlignment="Center"
+                                Margin="0,0,24,0">
+                        <TextBlock Text="CONTROL POR APLICACIÓN"
+                                   FontSize="10"
+                                   FontWeight="Bold"
+                                   Foreground="{StaticResource AccentBrush}" />
+                        <TextBlock Text="Control granular.&#10;Sin alterar el resto de la red."
+                                   Margin="0,14,0,0"
+                                   FontSize="30"
+                                   FontWeight="SemiBold"
+                                   LineHeight="38"
+                                   Foreground="{StaticResource PrimaryTextBrush}" />
+                        <TextBlock Text="NetControl se desarrolla por etapas. Ya puedes detectar, buscar y agregar ejecutables; todavía no aplica reglas ni cambia la conectividad."
+                                   Margin="0,14,0,0"
+                                   MaxWidth="610"
+                                   FontSize="13"
+                                   LineHeight="20"
+                                   TextWrapping="Wrap"
+                                   Foreground="{StaticResource SecondaryTextBrush}" />
+                        <Border Margin="0,20,0,0"
+                                Padding="11,7"
+                                HorizontalAlignment="Left"
+                                CornerRadius="8"
+                                Background="{StaticResource AccentMutedBrush}">
+                            <TextBlock Text="FASE 3 · ADMINISTRACIÓN DE APLICACIONES"
+                                       FontSize="10"
+                                       FontWeight="Bold"
+                                       Foreground="{StaticResource AccentBrush}" />
+                        </Border>
+                    </StackPanel>
+
+                    <Border Grid.Column="1"
+                            Padding="20"
+                            CornerRadius="13"
+                            Background="#0D1520"
+                            BorderBrush="{StaticResource DividerBrush}"
+                            BorderThickness="1">
+                        <StackPanel VerticalAlignment="Center">
+                            <TextBlock Text="ESTADO ACTUAL"
+                                       FontSize="9"
+                                       FontWeight="Bold"
+                                       Foreground="{StaticResource MutedTextBrush}" />
+                            <StackPanel Orientation="Horizontal" Margin="0,18,0,0">
+                                <Ellipse Width="8"
+                                         Height="8"
+                                         Fill="{StaticResource AccentBrush}"
+                                         VerticalAlignment="Center" />
+                                <TextBlock Text="Interfaz disponible"
+                                           Margin="9,0,0,0"
+                                           FontSize="12"
+                                           FontWeight="SemiBold"
+                                           Foreground="{StaticResource PrimaryTextBrush}" />
+                            </StackPanel>
+                            <Border Margin="0,16,0,16"
+                                    BorderBrush="{StaticResource DividerBrush}"
+                                    BorderThickness="0,1,0,0" />
+                            <TextBlock Text="Firewall"
+                                       FontSize="11"
+                                       Foreground="{StaticResource MutedTextBrush}" />
+                            <TextBlock Text="Sin cambios realizados"
+                                       Margin="0,4,0,0"
+                                       FontSize="12"
+                                       Foreground="{StaticResource SecondaryTextBrush}" />
+                        </StackPanel>
+                    </Border>
+                </Grid>
+            </Border>
+
+            <TextBlock Text="Estado de los módulos"
+                       Margin="0,28,0,13"
+                       FontSize="15"
+                       FontWeight="SemiBold"
+                       Foreground="{StaticResource PrimaryTextBrush}" />
+
+            <UniformGrid Columns="3">
+                <Border Margin="0,0,8,0"
+                        Padding="18"
+                        CornerRadius="12"
+                        Background="{StaticResource CardBrush}"
+                        BorderBrush="{StaticResource DividerBrush}"
+                        BorderThickness="1">
+                    <StackPanel>
+                        <TextBlock Text="COMPLETADO · FASE 3"
+                                   FontSize="9"
+                                   FontWeight="Bold"
+                                   Foreground="{StaticResource AccentBrush}" />
+                        <TextBlock Text="Aplicaciones"
+                                   Margin="0,11,0,0"
+                                   FontSize="14"
+                                   FontWeight="SemiBold"
+                                   Foreground="{StaticResource PrimaryTextBrush}" />
+                        <TextBlock Text="Detección, alta manual, búsqueda y retirada de ejecutables."
+                                   Margin="0,7,0,0"
+                                   FontSize="11"
+                                   LineHeight="17"
+                                   TextWrapping="Wrap"
+                                   Foreground="{StaticResource MutedTextBrush}" />
+                    </StackPanel>
+                </Border>
+
+                <Border Margin="4,0"
+                        Padding="18"
+                        CornerRadius="12"
+                        Background="{StaticResource CardBrush}"
+                        BorderBrush="{StaticResource DividerBrush}"
+                        BorderThickness="1">
+                    <StackPanel>
+                        <TextBlock Text="FASES 4–5"
+                                   FontSize="9"
+                                   FontWeight="Bold"
+                                   Foreground="{StaticResource AccentBrush}" />
+                        <TextBlock Text="Windows Firewall"
+                                   Margin="0,11,0,0"
+                                   FontSize="14"
+                                   FontWeight="SemiBold"
+                                   Foreground="{StaticResource PrimaryTextBrush}" />
+                        <TextBlock Text="Reglas individuales, verificadas y propias de NetControl."
+                                   Margin="0,7,0,0"
+                                   FontSize="11"
+                                   LineHeight="17"
+                                   TextWrapping="Wrap"
+                                   Foreground="{StaticResource MutedTextBrush}" />
+                    </StackPanel>
+                </Border>
+
+                <Border Margin="8,0,0,0"
+                        Padding="18"
+                        CornerRadius="12"
+                        Background="{StaticResource CardBrush}"
+                        BorderBrush="{StaticResource DividerBrush}"
+                        BorderThickness="1">
+                    <StackPanel>
+                        <TextBlock Text="FASE 6"
+                                   FontSize="9"
+                                   FontWeight="Bold"
+                                   Foreground="{StaticResource AccentBrush}" />
+                        <TextBlock Text="Datos e historial"
+                                   Margin="0,11,0,0"
+                                   FontSize="14"
+                                   FontWeight="SemiBold"
+                                   Foreground="{StaticResource PrimaryTextBrush}" />
+                        <TextBlock Text="SQLite, preferencias y registro de operaciones."
+                                   Margin="0,7,0,0"
+                                   FontSize="11"
+                                   LineHeight="17"
+                                   TextWrapping="Wrap"
+                                   Foreground="{StaticResource MutedTextBrush}" />
+                    </StackPanel>
+                </Border>
+            </UniformGrid>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>
